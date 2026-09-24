@@ -1,1 +1,60 @@
+# Object files
+*.o
+*.obj
 
+# Executables
+*.exe
+*.out
+*.app
+
+# Static and dynamic libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Common build output directories
+build/
+Build/
+bin/
+Bin/
+obj/
+Obj/
+out/
+Out/
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ipch/
+
+# Visual Studio workspace and user settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+*.sdf
+*.opensdf
+*.cache
+
+# Visual Studio profiling and test results
+*.coverage
+*.coveragexml
+TestResults/
+*.slnf
+
+
+# Visual Studio Code
+.vscode/
